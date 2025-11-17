@@ -3,3 +3,14 @@ title: "Writing"
 output: html_document
 ---
 
+```{r, echo = FALSE}
+library(readr)
+
+homicide <- read_csv("../data/homicide-data.csv")
+
+```
+
+# to creat your RSA key, type into your terminal 
+ssh-keygen -t rsa -b 4096 -C "tayinwang@gmail.com"
+
+
